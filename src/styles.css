@@ -73,10 +73,10 @@
   --radius: 0.375rem;
 
   /* Brand palette */
-  --night: oklch(0.194 0.03 257.5);
+  --night: oklch(0.215 0.035 255);
   --deep: oklch(0.252 0.041 252.3);
-  --sand: oklch(0.959 0.013 86.8);
-  --gold: oklch(0.728 0.138 89.7);
+  --sand: oklch(0.956 0.01 85);
+  --gold: oklch(0.69 0.1 82);
   --whatsapp: oklch(0.761 0.201 149.7);
 
   --background: oklch(1 0 0);
